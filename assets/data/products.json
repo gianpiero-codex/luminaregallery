@@ -1,8 +1,31 @@
 {
-  "last_updated": "2026-12-08T10:14:37.319244+00:00",
+  "last_updated": "2026-12-08T22:00:57.688188+00:00",
   "shop_id": "64473201",
-  "total": 64,
+  "total": 65,
   "products": [
+    {
+      "listing_id": 4635442492,
+      "title": "Atlantic Fury – Stormy Ocean Wave Watercolor Print, Dramatic Seascape Wall Art, Framed or Unframed",
+      "description": "Atlantic Fury captures the raw power of the ocean through expressive watercolor textures, deep marine blues, and luminous golden light breaking through a storm-filled sky.\n\nPart of the Untamed Horizons collection by Lumi",
+      "price": "27.00",
+      "currency": "EUR",
+      "url": "https://www.etsy.com/listing/4635442492/atlantic-fury-stormy-ocean-wave",
+      "image_url": "https://i.etsystatic.com/64473201/r/il/0817bd/9005325182/il_570xN.9005325182_3yaq.jpg",
+      "section": "Untamed Horizons",
+      "is_digital": false,
+      "type": "print",
+      "tags": [
+        "ocean wave art",
+        "watercolor print",
+        "stormy sea art",
+        "seascape wall art",
+        "ocean watercolor",
+        "coastal wall art",
+        "dramatic seascape",
+        "nautical wall art"
+      ],
+      "quantity": 26973
+    },
     {
       "listing_id": 4455469593,
       "title": "Neutral Architectural Abstract Wall Art, Museum-Grade Fine Art Print",
