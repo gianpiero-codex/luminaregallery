@@ -1,8 +1,31 @@
 {
-  "last_updated": "2026-12-11T04:12:56.687003+00:00",
+  "last_updated": "2026-12-11T21:14:45.534413+00:00",
   "shop_id": "64473201",
   "total": 65,
   "products": [
+    {
+      "listing_id": 4459430306,
+      "title": "Beijing Hutong Watercolor, Chinese Street Wall Art, Fine Art Print",
+      "description": "Hutong Corner Light distills urban heritage into architectural stillness.\n\nWeathered grey brick and aged wooden doors absorb the late afternoon glow, dissolving into layered watercolor texture and softened shadow. The ge",
+      "price": "27.00",
+      "currency": "EUR",
+      "url": "https://www.etsy.com/listing/4459430306/hutong-corner-light-beijing",
+      "image_url": "https://i.etsystatic.com/64473201/r/il/024785/7993452400/il_570xN.7993452400_g2wj.jpg",
+      "section": "City Art",
+      "is_digital": false,
+      "type": "print",
+      "tags": [
+        "beijing wall art",
+        "hutong art",
+        "china watercolor",
+        "copper wall decor",
+        "beijing art print",
+        "asian wall art",
+        "urban watercolor",
+        "chinese decor"
+      ],
+      "quantity": 998
+    },
     {
       "listing_id": 4635442492,
       "title": "Atlantic Fury – Stormy Ocean Wave Watercolor Print, Dramatic Seascape Wall Art, Framed or Unframed",
@@ -184,29 +207,6 @@
         "catholic decor",
         "sacred wall art",
         "christian decor"
-      ],
-      "quantity": 999
-    },
-    {
-      "listing_id": 4459430306,
-      "title": "Beijing Hutong Watercolor, Chinese Street Wall Art, Fine Art Print",
-      "description": "Hutong Corner Light distills urban heritage into architectural stillness.\n\nWeathered grey brick and aged wooden doors absorb the late afternoon glow, dissolving into layered watercolor texture and softened shadow. The ge",
-      "price": "27.00",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4459430306/hutong-corner-light-beijing",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/024785/7993452400/il_570xN.7993452400_g2wj.jpg",
-      "section": "City Art",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "beijing wall art",
-        "hutong art",
-        "china watercolor",
-        "copper wall decor",
-        "beijing art print",
-        "asian wall art",
-        "urban watercolor",
-        "chinese decor"
       ],
       "quantity": 999
     },
