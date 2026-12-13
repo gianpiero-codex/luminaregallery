@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-12T11:21:33.490277+00:00",
+  "last_updated": "2026-12-13T03:09:48.943886+00:00",
   "shop_id": "64473201",
-  "total": 65,
+  "total": 63,
   "products": [
     {
       "listing_id": 4459430306,
@@ -1449,52 +1449,6 @@
         "sisterhood art",
         "emotional bond",
         "roots artwork"
-      ],
-      "quantity": 10989
-    },
-    {
-      "listing_id": 4553977842,
-      "title": "Romantic Couple Beach Wall Art, Colorful Fine Art Print by Tiziana Petrosino",
-      "description": "&quot;Safe in Your Arms&quot; is a fine art print derived from a hand-painted original by artist Tiziana Petrosino, part of the Inner Visions collection — Born on Canvas. This artwork captures a tender embrace on a vibra",
-      "price": "27.00",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4553977842/safe-in-your-arms-romantic-couple-fine",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/b8b2bd/8368801608/il_570xN.8368801608_6md3.jpg",
-      "section": "Inner Visions",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "fine art print",
-        "emotional art",
-        "figurative painting",
-        "beach art print",
-        "modern wall art",
-        "colorful art print",
-        "inner visions art",
-        "gift for art lover"
-      ],
-      "quantity": 10989
-    },
-    {
-      "listing_id": 4553900998,
-      "title": "Woman with Wine Fine Art Print, Moody Feminine Wall Art",
-      "description": "&quot;Velvet Hour&quot; is a fine-art print derived from an original hand-painted work by Tiziana Petrosino, featured in the Inner Visions collection — Born on Canvas. This piece captures a contemplative figure in a stri",
-      "price": "27.00",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4553900998/velvet-hour-woman-wine-print-moody",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/992d8e/8368263910/il_570xN.8368263910_rzbo.jpg",
-      "section": "Inner Visions",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "fine art print",
-        "woman painting",
-        "black dress art",
-        "wine glass art",
-        "contemporary art",
-        "expressionist art",
-        "inner visions",
-        "tiziana petrosino"
       ],
       "quantity": 10989
     }
