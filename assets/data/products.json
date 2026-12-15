@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-14T08:08:38.695848+00:00",
+  "last_updated": "2026-12-15T05:30:51.285345+00:00",
   "shop_id": "64473201",
-  "total": 63,
+  "total": 62,
   "products": [
     {
       "listing_id": 4459430306,
@@ -1428,29 +1428,6 @@
         "contemporary art"
       ],
       "quantity": 998
-    },
-    {
-      "listing_id": 4555008819,
-      "title": "Tree of Life Woman Wall Art Print | Entwined Souls Fine Art | Family Roots Symbol | Female Figure Decor | Tiziana Petrosino",
-      "description": "“Entwined Souls” presents two women intertwined within the tree of life, a hand-painted scene expressing shared roots and deep connection. This artwork invites reflection and calm—ideal for meditation rooms, bedrooms, or",
-      "price": "27.00",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4555008819/entwined-souls-tree-of-life-print-by",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/4cb309/8423989169/il_570xN.8423989169_jofl.jpg",
-      "section": "Inner Visions",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "tree of life art",
-        "woman wall art",
-        "symbolic wall decor",
-        "family tree print",
-        "female figures art",
-        "sisterhood art",
-        "emotional bond",
-        "roots artwork"
-      ],
-      "quantity": 10989
     }
   ]
 }
