@@ -1,8 +1,31 @@
 {
-  "last_updated": "2026-12-18T20:57:40.711081+00:00",
+  "last_updated": "2026-12-19T00:15:54.445569+00:00",
   "shop_id": "64473201",
   "total": 62,
   "products": [
+    {
+      "listing_id": 4557694086,
+      "title": "Colorful Abstract Woman Wall Art, Blue and Gold Spiritual Print",
+      "description": "Where My Soul Finds You is an expressive fine art print based on an original hand-painted artwork by Italian artist Tiziana Petrosino.\n\nA dark female silhouette rises through sweeping layers of blue, gold, red and radian",
+      "price": "32.34",
+      "currency": "EUR",
+      "url": "https://www.etsy.com/listing/4557694086/where-my-soul-finds-you-abstract-woman",
+      "image_url": "https://i.etsystatic.com/64473201/r/il/85a89a/8443683605/il_570xN.8443683605_7usy.jpg",
+      "section": "Inner Visions",
+      "is_digital": false,
+      "type": "print",
+      "tags": [
+        "abstract woman art",
+        "woman wall art",
+        "spiritual wall art",
+        "colorful wall art",
+        "blue gold wall art",
+        "female silhouette",
+        "expressive wall art",
+        "modern woman print"
+      ],
+      "quantity": 10989
+    },
     {
       "listing_id": 4459936141,
       "title": "Neutral Limestone Wall Art, Textured Mineral Fine Art Print",
@@ -1403,29 +1426,6 @@
         "figurative print",
         "coastal wall art",
         "seascape art"
-      ],
-      "quantity": 10989
-    },
-    {
-      "listing_id": 4557694086,
-      "title": "Colorful Abstract Woman Wall Art, Blue and Gold Spiritual Print",
-      "description": "Where My Soul Finds You is an expressive fine art print based on an original hand-painted artwork by Italian artist Tiziana Petrosino.\n\nA dark female silhouette rises through sweeping layers of blue, gold, red and radian",
-      "price": "32.34",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4557694086/where-my-soul-finds-you-abstract-woman",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/85a89a/8443683605/il_570xN.8443683605_7usy.jpg",
-      "section": "Inner Visions",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "abstract woman art",
-        "woman wall art",
-        "spiritual wall art",
-        "colorful wall art",
-        "blue gold wall art",
-        "female silhouette",
-        "expressive wall art",
-        "modern woman print"
       ],
       "quantity": 10989
     }
