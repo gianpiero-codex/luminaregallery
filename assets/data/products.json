@@ -1,8 +1,31 @@
 {
-  "last_updated": "2026-12-21T08:32:48.553383+00:00",
+  "last_updated": "2026-12-21T18:42:42.463827+00:00",
   "shop_id": "64473201",
-  "total": 62,
+  "total": 63,
   "products": [
+    {
+      "listing_id": 4645458287,
+      "title": "Coastal Watercolor Print, Sunlit Beach Landscape, Blue Ocean Seascape Wall Art",
+      "description": "Golden sunlight dances across turquoise waves in this expressive watercolor beach painting, capturing a serene coastal view with distant headlands and warm sand.\n\n__________________________________________________\n\nFrame",
+      "price": "27.00",
+      "currency": "EUR",
+      "url": "https://www.etsy.com/listing/4645458287/coastal-watercolor-print-sunlit-beach",
+      "image_url": "https://i.etsystatic.com/64473201/r/il/72c4d5/9125741191/il_570xN.9125741191_4y8t.jpg",
+      "section": "Untamed Horizons",
+      "is_digital": false,
+      "type": "print",
+      "tags": [
+        "coastal wall art",
+        "beach watercolor",
+        "ocean wall decor",
+        "seascape print",
+        "beach house decor",
+        "mediterranean art",
+        "coastal landscape",
+        "blue ocean print"
+      ],
+      "quantity": 26973
+    },
     {
       "listing_id": 4557694086,
       "title": "Colorful Abstract Woman Wall Art, Blue and Gold Spiritual Print",
