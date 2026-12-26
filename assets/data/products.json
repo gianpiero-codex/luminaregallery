@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-25T21:27:29.371605+00:00",
+  "last_updated": "2026-12-26T01:33:55.427887+00:00",
   "shop_id": "64473201",
-  "total": 63,
+  "total": 62,
   "products": [
     {
       "listing_id": 4645458287,
@@ -1426,29 +1426,6 @@
         "modern decor",
         "textured art",
         "nature print"
-      ],
-      "quantity": 10989
-    },
-    {
-      "listing_id": 4561996344,
-      "title": "Child by the Sea Fine Art Print, Emotional Coastal Wall Art",
-      "description": "The &quot;Where the Light Finds You&quot; art print is a faithful reproduction of an original hand-painted artwork by Tiziana Petrosino. This piece captures a solitary figure in a red hood kneeling on a beach, accompanie",
-      "price": "27.00",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4561996344/child-on-beach-art-print-sunset-ocean",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/29c27e/8427036424/il_570xN.8427036424_a2c2.jpg",
-      "section": "Inner Visions",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "child beach art",
-        "sunset wall art",
-        "ocean art print",
-        "beach wall art",
-        "emotional art",
-        "figurative print",
-        "coastal wall art",
-        "seascape art"
       ],
       "quantity": 10989
     }
