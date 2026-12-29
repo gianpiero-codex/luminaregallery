@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29T10:33:25.769409+00:00",
+  "last_updated": "2026-12-29T18:36:39.662673+00:00",
   "shop_id": "64473201",
-  "total": 62,
+  "total": 60,
   "products": [
     {
       "listing_id": 4645458287,
@@ -1380,52 +1380,6 @@
         "shadow art",
         "contemporary art",
         "blue white art"
-      ],
-      "quantity": 10989
-    },
-    {
-      "listing_id": 4564343116,
-      "title": "Warm Light Architectural Wall Art, Minimalist Abstract Print",
-      "description": "This artwork, &quot;Solar Chamber,&quot; captures a serene and contemplative moment within a warm, minimalist interior space. A circular opening above directs a beam of golden light onto a central pedestal, inviting quie",
-      "price": "32.34",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4564343116/minimalist-architecture-print-warm-light",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/73cb18/8444129680/il_570xN.8444129680_oi1j.jpg",
-      "section": "Abstract Art",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "architecture print",
-        "minimalist print",
-        "warm light art",
-        "modern wall art",
-        "abstract wall art",
-        "earth tone decor",
-        "golden light art",
-        "contemporary print"
-      ],
-      "quantity": 10989
-    },
-    {
-      "listing_id": 4564294065,
-      "title": "Black and White Stone Wall Art, Abstract Mineral Texture Print",
-      "description": "This artwork captures a detailed abstract view of geological terrain textures in calming monochrome shades, evoking themes of silence and compressed form. The rugged black and white composition offers a contemplative moo",
-      "price": "32.34",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4564294065/black-and-white-stone-wall-art-print",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/6763d7/8443930198/il_570xN.8443930198_issu.jpg",
-      "section": "Abstract Art",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "monochrome art",
-        "geological art",
-        "wall art print",
-        "abstract nature",
-        "black and white",
-        "modern decor",
-        "textured art",
-        "nature print"
       ],
       "quantity": 10989
     }
