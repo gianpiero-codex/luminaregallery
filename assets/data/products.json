@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29T18:36:39.662673+00:00",
+  "last_updated": "2026-12-30T00:13:30.232731+00:00",
   "shop_id": "64473201",
-  "total": 60,
+  "total": 58,
   "products": [
     {
       "listing_id": 4645458287,
@@ -1334,52 +1334,6 @@
         "architectural art",
         "beige aesthetic",
         "taupe art"
-      ],
-      "quantity": 10989
-    },
-    {
-      "listing_id": 4564568674,
-      "title": "Geometric Abstract Wall Art, Light and Shadow Fine Art Print",
-      "description": "This abstract geometric print captures a dynamic interplay of light and shadow, featuring architectural forms that create depth and visual interest. Layers of dark and light tones intersect, evoking a sense of structured",
-      "price": "27.00",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4564568674/geometric-abstract-print-with-light-and",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/67271d/8445748286/il_570xN.8445748286_9lwz.jpg",
-      "section": "Abstract Art",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "geometric art",
-        "abstract print",
-        "shadow play",
-        "modern wall art",
-        "minimalist decor",
-        "dark academia art",
-        "architectural print",
-        "abstract shapes"
-      ],
-      "quantity": 10989
-    },
-    {
-      "listing_id": 4564542468,
-      "title": "Navy and Off-White Geometric Wall Art, Minimalist Abstract Print",
-      "description": "This abstract print, titled &#39;Axis of Restraint,&#39; captures a minimalist interplay of geometric forms, light, and shadow. Deep navy and soft off-white planes intersect, creating a sense of calm and depth. This cont",
-      "price": "27.00",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4564542468/axis-of-restraint-abstract-print-deep",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/0d460e/8493420489/il_570xN.8493420489_t8sa.jpg",
-      "section": "Abstract Art",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "abstract art",
-        "minimalist print",
-        "navy wall art",
-        "geometric art",
-        "modern decor",
-        "shadow art",
-        "contemporary art",
-        "blue white art"
       ],
       "quantity": 10989
     }
