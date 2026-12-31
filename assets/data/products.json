@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31T17:44:19.032583+00:00",
+  "last_updated": "2026-12-31T23:15:32.902311+00:00",
   "shop_id": "64473201",
-  "total": 58,
+  "total": 57,
   "products": [
     {
       "listing_id": 4645458287,
@@ -1311,29 +1311,6 @@
         "serene artwork",
         "light art",
         "geometric print"
-      ],
-      "quantity": 10989
-    },
-    {
-      "listing_id": 4565621792,
-      "title": "Neutral Geometric Wall Art, Minimalist Architectural Print",
-      "description": "This artwork presents a serene composition of geometric forms, featuring interlocking blocks and planes in subtle beige, taupe, and off-white tones. The interplay of light and shadow highlights the structured yet tranqui",
-      "price": "27.00",
-      "currency": "EUR",
-      "url": "https://www.etsy.com/listing/4565621792/abstract-geometric-wall-art-minimalist",
-      "image_url": "https://i.etsystatic.com/64473201/r/il/264857/8501587521/il_570xN.8501587521_9etq.jpg",
-      "section": "Abstract Art",
-      "is_digital": false,
-      "type": "print",
-      "tags": [
-        "abstract wall art",
-        "geometric print",
-        "minimalist art",
-        "neutral decor",
-        "modern art print",
-        "architectural art",
-        "beige aesthetic",
-        "taupe art"
       ],
       "quantity": 10989
     }
